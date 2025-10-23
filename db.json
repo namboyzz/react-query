@@ -1,0 +1,28 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "name": "Product 1",
+      "price": 10.99,
+      "description": "description A"
+    },
+    {
+      "id": "2",
+      "name": "Product 2",
+      "price": 15.49,
+      "description": "description B"
+    },
+    {
+      "name": "Product 3 3",
+      "price": 7.99,
+      "description": "description A",
+      "id": "3"
+    },
+    {
+      "id": "e5f8",
+      "name": "12312",
+      "price": 3213,
+      "description": "123123"
+    }
+  ]
+}
